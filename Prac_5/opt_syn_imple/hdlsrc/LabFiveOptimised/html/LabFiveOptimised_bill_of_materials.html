@@ -1,0 +1,1085 @@
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="rtwreport.css" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>
+High-level Resource Utilization Report for LabFiveOptimised
+</title>
+
+</head>
+<body bgcolor="#ffffff" link="0033CC" vlink="#666666" onload="try {if (top) {if (top.rtwPageOnLoad) top.rtwPageOnLoad('rtwIdBillOfMaterials'); else local_onload();}} catch(err) {};hdlTableShrink(this, 'Multiply_1_1');hdlTableShrink(this, 'Adder_1_1');hdlTableShrink(this, 'Adder_1_2');hdlTableShrink(this, 'Adder_1_3');hdlTableShrink(this, 'Adder_1_4');hdlTableShrink(this, 'Adder_1_5');hdlTableShrink(this, 'Adder_1_6');hdlTableShrink(this, 'Adder_1_7');hdlTableShrink(this, 'Adder_1_8');hdlTableShrink(this, 'Adder_1_9');hdlTableShrink(this, 'Adder_1_10');hdlTableShrink(this, 'Adder_1_11');hdlTableShrink(this, 'Adder_1_12');hdlTableShrink(this, 'Adder_1_13');hdlTableShrink(this, 'Adder_1_14');hdlTableShrink(this, 'Adder_1_15');hdlTableShrink(this, 'Adder_1_16');hdlTableShrink(this, 'Register_1_1');hdlTableShrink(this, 'Register_1_2');hdlTableShrink(this, 'Register_1_3');hdlTableShrink(this, 'Register_1_4');hdlTableShrink(this, 'Register_1_5');hdlTableShrink(this, 'Register_1_6');hdlTableShrink(this, 'Register_1_7');hdlTableShrink(this, 'Register_1_8');hdlTableShrink(this, 'Register_1_9');hdlTableShrink(this, 'Register_1_10');hdlTableShrink(this, 'Register_1_11');hdlTableShrink(this, 'Register_1_12');hdlTableShrink(this, 'Register_1_13');hdlTableShrink(this, 'Register_1_14');hdlTableShrink(this, 'Register_1_15');hdlTableShrink(this, 'Register_1_16');hdlTableShrink(this, 'Input_Port');hdlTableShrink(this, 'Output_Port');">
+<script>
+<!--
+function hdlTableShrink(o,tagNameStr)
+{
+var temp = document.getElementsByName(tagNameStr);
+if (temp[0].style.display == "")
+{
+	temp[0].style.display = "none";
+	o.innerHTML = '<span style="font-family:monospace">[+]</span>';
+}
+else
+{
+	temp[0].style.display = "";
+	o.innerHTML = '<span style="font-family:monospace">[-]</span>';
+}
+}
+// -->
+</script>
+<script>
+<!--
+function hdlTableCollapseAll(o, numNtks, numComps)
+{
+	var id = "";
+	for (i = 1; i <= numNtks; i++)
+	{
+		for (j = 1; j <= numComps; j++)
+		{
+			id = "Multiply" + "_" + i + "_" + j;
+			var temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Adder" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Subtractor" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Register" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "RAM" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Multiplexer" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+		}
+	}
+	var collapsibles = document.getElementsByName('collapsible');
+	for (i = 0; i < collapsibles.length; i++)
+	{
+		collapsibles[i].innerHTML = '<span style="font-family:monospace">[+]</span>';
+	}
+}
+// -->
+</script>
+<script>
+<!--
+function hdlTableExpandAll(o, numNtks, numComps)
+{
+	var id = "";
+	for (i = 1; i <= numNtks; i++)
+	{
+		for (j = 1; j <= numComps; j++)
+		{
+			id = "Multiply" + "_" + i + "_" + j;
+			var temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Adder" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Subtractor" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Register" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "RAM" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Multiplexer" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+		}
+	}
+	var collapsibles = document.getElementsByName('collapsible');
+	for (i = 0; i < collapsibles.length; i++)
+	{
+		collapsibles[i].innerHTML = '<span style="font-family:monospace">[-]</span>';
+	}
+}
+// -->
+</script>
+<font SIZE="+2" COLOR="#000066">
+Generic Resource Report for LabFiveOptimised
+</font>
+<br /><br /><br /><a name="Summary">
+<font size="+1" color="#000066">
+<b class="midprod">
+Summary
+</b>
+
+</font>
+
+</a>
+<br /><br /><table width="100%" border="1">
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+Multipliers
+</td>
+<td align="center" valign="top" style="border-style: none">
+13
+</td>
+
+</tr>
+<tr style="background-color: #ffffff">
+<td align="left" valign="top" style="border-style: none">
+Adders/Subtractors
+</td>
+<td align="center" valign="top" style="border-style: none">
+16
+</td>
+
+</tr>
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+Registers
+</td>
+<td align="center" valign="top" style="border-style: none">
+33
+</td>
+
+</tr>
+<tr style="background-color: #ffffff">
+<td align="left" valign="top" style="border-style: none">
+Total 1-Bit Registers
+</td>
+<td align="center" valign="top" style="border-style: none">
+615
+</td>
+
+</tr>
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+RAMs
+</td>
+<td align="center" valign="top" style="border-style: none">
+0
+</td>
+
+</tr>
+<tr style="background-color: #ffffff">
+<td align="left" valign="top" style="border-style: none">
+Multiplexers
+</td>
+<td align="center" valign="top" style="border-style: none">
+0
+</td>
+
+</tr>
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+I/O Bits
+</td>
+<td align="center" valign="top" style="border-style: none">
+50
+</td>
+
+</tr>
+<tr style="background-color: #ffffff">
+<td align="left" valign="top" style="border-style: none">
+Static Shift operators
+</td>
+<td align="center" valign="top" style="border-style: none">
+0
+</td>
+
+</tr>
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+Dynamic Shift operators
+</td>
+<td align="center" valign="top" style="border-style: none">
+0
+</td>
+
+</tr>
+
+</table>
+<br /><br /><a name="Detailed Report">
+<font size="+1" color="#000066">
+<b class="midprod">
+Detailed Report
+</b>
+
+</font>
+
+</a>
+<br /><br /><p><hr /></p><h5>
+Report for Subsystem:    <a href="matlab:coder.internal.code2model('LabFiveOptimised:86')" name="code2model" class="code2model">
+FIR Filter
+</a>
+
+</h5>
+<h5>
+Multipliers (13)
+</h5>
+<span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Multiply_1_1')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+10x15-bit Multiply 							: 13
+</span>
+<span name="Multiply_1_1" id="Multiply_1_1">
+<ul class="SystemdefinedCollapse" id="f9de9df0-de40-4c2d-a100-4e41852bdf6e" dataCollapse="off">
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:27')" name="code2model" class="code2model">
+Gain17
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:95')" name="code2model" class="code2model">
+Gain15
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:94')" name="code2model" class="code2model">
+Gain14
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:93')" name="code2model" class="code2model">
+Gain13
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:92')" name="code2model" class="code2model">
+Gain12
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:91')" name="code2model" class="code2model">
+Gain11
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:89')" name="code2model" class="code2model">
+Gain9
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:97')" name="code2model" class="code2model">
+Gain1
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:98')" name="code2model" class="code2model">
+Gain2
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:99')" name="code2model" class="code2model">
+Gain3
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:100')" name="code2model" class="code2model">
+Gain4
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:102')" name="code2model" class="code2model">
+Gain6
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:90')" name="code2model" class="code2model">
+Gain10
+</a>
+
+</li>
+
+</ul>
+<span class="SDCollapseControl" onmouseover="this.style.cursor = 'pointer'">
+&#8743; Less
+</span>
+<br />
+</span>
+<br /><h5>
+Adders/Subtractors (16)
+</h5>
+<span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_1')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+16x16-bit Adder 							: 1
+</span>
+<span name="Adder_1_1" id="Adder_1_1">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:36')" name="code2model" class="code2model">
+Sum
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_2')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+17x17-bit Adder 							: 1
+</span>
+<span name="Adder_1_2" id="Adder_1_2">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:37')" name="code2model" class="code2model">
+Sum1
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_3')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+18x18-bit Adder 							: 1
+</span>
+<span name="Adder_1_3" id="Adder_1_3">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:44')" name="code2model" class="code2model">
+Sum2
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_4')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+19x19-bit Adder 							: 1
+</span>
+<span name="Adder_1_4" id="Adder_1_4">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:45')" name="code2model" class="code2model">
+Sum3
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_5')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+20x20-bit Adder 							: 1
+</span>
+<span name="Adder_1_5" id="Adder_1_5">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:46')" name="code2model" class="code2model">
+Sum4
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_6')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+21x21-bit Adder 							: 1
+</span>
+<span name="Adder_1_6" id="Adder_1_6">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:47')" name="code2model" class="code2model">
+Sum5
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_7')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+22x22-bit Adder 							: 1
+</span>
+<span name="Adder_1_7" id="Adder_1_7">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:48')" name="code2model" class="code2model">
+Sum6
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_8')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+23x23-bit Adder 							: 1
+</span>
+<span name="Adder_1_8" id="Adder_1_8">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:49')" name="code2model" class="code2model">
+Sum7
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_9')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+24x24-bit Adder 							: 1
+</span>
+<span name="Adder_1_9" id="Adder_1_9">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:50')" name="code2model" class="code2model">
+Sum8
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_10')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+25x25-bit Adder 							: 1
+</span>
+<span name="Adder_1_10" id="Adder_1_10">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:51')" name="code2model" class="code2model">
+Sum9
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_11')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+26x26-bit Adder 							: 1
+</span>
+<span name="Adder_1_11" id="Adder_1_11">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:38')" name="code2model" class="code2model">
+Sum11
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_12')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+27x27-bit Adder 							: 1
+</span>
+<span name="Adder_1_12" id="Adder_1_12">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:39')" name="code2model" class="code2model">
+Sum12
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_13')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+28x28-bit Adder 							: 1
+</span>
+<span name="Adder_1_13" id="Adder_1_13">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:40')" name="code2model" class="code2model">
+Sum13
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_14')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+29x29-bit Adder 							: 1
+</span>
+<span name="Adder_1_14" id="Adder_1_14">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:41')" name="code2model" class="code2model">
+Sum14
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_15')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+30x30-bit Adder 							: 1
+</span>
+<span name="Adder_1_15" id="Adder_1_15">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:42')" name="code2model" class="code2model">
+Sum15
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Adder_1_16')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+31x31-bit Adder 							: 1
+</span>
+<span name="Adder_1_16" id="Adder_1_16">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:43')" name="code2model" class="code2model">
+Sum16
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><h5>
+Registers (33)
+</h5>
+<span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_1')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+15-bit Register 							: 18
+</span>
+<span name="Register_1_1" id="Register_1_1">
+<ul class="SystemdefinedCollapse" id="968e6846-403b-479c-9056-c6090c068eed" dataCollapse="off">
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:67')" name="code2model" class="code2model">
+Delay17
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:53')" name="code2model" class="code2model">
+Delay16
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:68')" name="code2model" class="code2model">
+Delay18
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:69')" name="code2model" class="code2model">
+Delay19
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:70')" name="code2model" class="code2model">
+Delay20
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:71')" name="code2model" class="code2model">
+Delay21
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:72')" name="code2model" class="code2model">
+Delay22
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:73')" name="code2model" class="code2model">
+Delay23
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:74')" name="code2model" class="code2model">
+Delay24
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:75')" name="code2model" class="code2model">
+Delay25
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:77')" name="code2model" class="code2model">
+Delay27
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:80')" name="code2model" class="code2model">
+Delay30
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:81')" name="code2model" class="code2model">
+Delay31
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:82')" name="code2model" class="code2model">
+Delay32
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:76')" name="code2model" class="code2model">
+Delay26
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:83')" name="code2model" class="code2model">
+Delay33
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:78')" name="code2model" class="code2model">
+Delay28
+</a>
+
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:79')" name="code2model" class="code2model">
+Delay29
+</a>
+
+</li>
+
+</ul>
+<span class="SDCollapseControl" onmouseover="this.style.cursor = 'pointer'">
+&#8743; Less
+</span>
+<br />
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_2')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+16-bit Register 							: 1
+</span>
+<span name="Register_1_2" id="Register_1_2">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:3')" name="code2model" class="code2model">
+Delay1
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_3')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+17-bit Register 							: 1
+</span>
+<span name="Register_1_3" id="Register_1_3">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:10')" name="code2model" class="code2model">
+Delay2
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_4')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+18-bit Register 							: 1
+</span>
+<span name="Register_1_4" id="Register_1_4">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:54')" name="code2model" class="code2model">
+Delay3
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_5')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+19-bit Register 							: 1
+</span>
+<span name="Register_1_5" id="Register_1_5">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:55')" name="code2model" class="code2model">
+Delay4
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_6')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+20-bit Register 							: 1
+</span>
+<span name="Register_1_6" id="Register_1_6">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:56')" name="code2model" class="code2model">
+Delay5
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_7')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+21-bit Register 							: 1
+</span>
+<span name="Register_1_7" id="Register_1_7">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:57')" name="code2model" class="code2model">
+Delay6
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_8')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+22-bit Register 							: 1
+</span>
+<span name="Register_1_8" id="Register_1_8">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:58')" name="code2model" class="code2model">
+Delay7
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_9')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+23-bit Register 							: 1
+</span>
+<span name="Register_1_9" id="Register_1_9">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:59')" name="code2model" class="code2model">
+Delay8
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_10')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+24-bit Register 							: 1
+</span>
+<span name="Register_1_10" id="Register_1_10">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:60')" name="code2model" class="code2model">
+Delay9
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_11')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+25-bit Register 							: 1
+</span>
+<span name="Register_1_11" id="Register_1_11">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:61')" name="code2model" class="code2model">
+Delay10
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_12')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+26-bit Register 							: 1
+</span>
+<span name="Register_1_12" id="Register_1_12">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:62')" name="code2model" class="code2model">
+Delay11
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_13')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+27-bit Register 							: 1
+</span>
+<span name="Register_1_13" id="Register_1_13">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:63')" name="code2model" class="code2model">
+Delay12
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_14')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+28-bit Register 							: 1
+</span>
+<span name="Register_1_14" id="Register_1_14">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:64')" name="code2model" class="code2model">
+Delay13
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_15')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+29-bit Register 							: 1
+</span>
+<span name="Register_1_15" id="Register_1_15">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:65')" name="code2model" class="code2model">
+Delay14
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Register_1_16')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+30-bit Register 							: 1
+</span>
+<span name="Register_1_16" id="Register_1_16">
+<ul>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:66')" name="code2model" class="code2model">
+Delay15
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><h5>
+Number of I/O Bits (50)
+</h5>
+<span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Input_Port')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+Number of Input Bits: 18
+</span>
+<span name="Input_Port" id="Input_Port">
+<ul>
+<li>
+clk: 1 bit
+</li>
+<li>
+reset: 1 bit
+</li>
+<li>
+clk_enable: 1 bit
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:87')" name="code2model" class="code2model">
+In1
+</a>
+: 15 bits
+</li>
+
+</ul>
+
+</span>
+<br /><span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'Output_Port')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span style="font-family:monospace">
+Number of Output Bits: 32
+</span>
+<span name="Output_Port" id="Output_Port">
+<ul>
+<li>
+ce_out: 1 bit
+</li>
+<li>
+<a href="matlab:coder.internal.code2model('LabFiveOptimised:88')" name="code2model" class="code2model">
+Out1
+</a>
+: 31 bits
+</li>
+
+</ul>
+
+</span>
+<br /><p><hr /></p>
+</body>
+
+</html>

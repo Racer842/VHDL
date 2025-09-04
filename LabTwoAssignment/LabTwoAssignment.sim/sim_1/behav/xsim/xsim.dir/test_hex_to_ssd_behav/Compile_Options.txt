@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "test_hex_to_ssd_behav" "xil_defaultlib.test_hex_to_ssd" -log "elaborate.log" 

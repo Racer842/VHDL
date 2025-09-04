@@ -1,0 +1,287 @@
+
+*** Running vivado
+    with args -log TopLevelSequenceDetector.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source TopLevelSequenceDetector.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source TopLevelSequenceDetector.tcl -notrace
+create_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 378.625 ; gain = 70.910
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/utils_1/imports/synth_1/TopLevelSequenceDetector.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/utils_1/imports/synth_1/TopLevelSequenceDetector.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top TopLevelSequenceDetector -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 49416
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1206.828 ; gain = 409.238
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'TopLevelSequenceDetector' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:35]
+INFO: [Synth 8-3491] module 'ClockDivider' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/ClockDivider.vhd:25' bound to instance 'ClockDivider_inst' of component 'ClockDivider' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:102]
+INFO: [Synth 8-638] synthesizing module 'ClockDivider' [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/ClockDivider.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'ClockDivider' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/ClockDivider.vhd:30]
+INFO: [Synth 8-3491] module 'SixteenBitRegister' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/SixteenBitRegister.vhd:6' bound to instance 'SixteenBitRegister_inst' of component 'SixteenBitRegister' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:104]
+INFO: [Synth 8-638] synthesizing module 'SixteenBitRegister' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/SixteenBitRegister.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'SixteenBitRegister' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/SixteenBitRegister.vhd:15]
+INFO: [Synth 8-3491] module 'Sequence_Detection_FSM' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/Sequence_Detection_FSM.vhd:25' bound to instance 'Sequence_Detection_FSM_inst' of component 'Sequence_Detection_FSM' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:112]
+INFO: [Synth 8-638] synthesizing module 'Sequence_Detection_FSM' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/Sequence_Detection_FSM.vhd:33]
+INFO: [Synth 8-256] done synthesizing module 'Sequence_Detection_FSM' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/Sequence_Detection_FSM.vhd:33]
+INFO: [Synth 8-3491] module 'BCD_Counter' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/BCD_Counter.vhd:27' bound to instance 'BCD_Counter_inst' of component 'BCD_Counter' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:119]
+INFO: [Synth 8-638] synthesizing module 'BCD_Counter' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/BCD_Counter.vhd:35]
+INFO: [Synth 8-256] done synthesizing module 'BCD_Counter' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/BCD_Counter.vhd:35]
+INFO: [Synth 8-3491] module 'Display_Counter' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/Display_Counter.vhd:26' bound to instance 'Display_Counter_inst' of component 'Display_Counter' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:126]
+INFO: [Synth 8-638] synthesizing module 'Display_Counter' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/Display_Counter.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'Display_Counter' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/Display_Counter.vhd:31]
+INFO: [Synth 8-3491] module 'TwoByOneMux' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TwoByOneMux.vhd:25' bound to instance 'TwoByOneMux_inst' of component 'TwoByOneMux' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:128]
+INFO: [Synth 8-638] synthesizing module 'TwoByOneMux' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TwoByOneMux.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'TwoByOneMux' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TwoByOneMux.vhd:32]
+INFO: [Synth 8-3491] module 'hex_to_ssd' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/hex_to_ssd.vhd:37' bound to instance 'hex_to_ssd_inst' of component 'hex_to_ssd' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:134]
+INFO: [Synth 8-638] synthesizing module 'hex_to_ssd' [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/hex_to_ssd.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'hex_to_ssd' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/hex_to_ssd.vhd:43]
+INFO: [Synth 8-3491] module 'anode_select' declared at 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/anode_select.vhd:25' bound to instance 'anode_select_inst' of component 'anode_select' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:136]
+INFO: [Synth 8-638] synthesizing module 'anode_select' [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/anode_select.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'anode_select' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/anode_select.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'TopLevelSequenceDetector' (0#1) [C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd:35]
+WARNING: [Synth 8-7129] Port reset in module Sequence_Detection_FSM is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1297.531 ; gain = 499.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1297.531 ; gain = 499.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1297.531 ; gain = 499.941
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1297.531 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/constrs_1/new/nexys_board.xdc]
+Finished Parsing XDC File [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/constrs_1/new/nexys_board.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/constrs_1/new/nexys_board.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/TopLevelSequenceDetector_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/TopLevelSequenceDetector_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1342.535 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1342.535 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:17 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:17 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:17 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'currentState_reg' in module 'Sequence_Detection_FSM'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      s0 |                              000 |                              000
+                      s1 |                              001 |                              001
+                      s2 |                              010 |                              010
+                      s3 |                              011 |                              011
+                      s4 |                              100 |                              100
+                      s5 |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'currentState_reg' using encoding 'sequential' in module 'Sequence_Detection_FSM'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:17 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 3     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 3     
+	   3 Input    1 Bit        Muxes := 1     
+	   6 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port cathode[0] driven by constant 1
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port anode[7] driven by constant 1
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port anode[6] driven by constant 1
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port anode[5] driven by constant 1
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port anode[4] driven by constant 1
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port anode[3] driven by constant 1
+WARNING: [Synth 8-3917] design TopLevelSequenceDetector has port anode[2] driven by constant 1
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:20 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:25 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:25 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:26 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:29 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:29 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:29 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:29 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:29 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:30 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     8|
+|3     |LUT1   |     4|
+|4     |LUT2   |     5|
+|5     |LUT3   |     7|
+|6     |LUT4   |     8|
+|7     |LUT5   |     9|
+|8     |LUT6   |    20|
+|9     |MUXF7  |     2|
+|10    |FDCE   |     8|
+|11    |FDRE   |    62|
+|12    |IBUF   |    19|
+|13    |OBUF   |    16|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:30 . Memory (MB): peak = 1342.535 ; gain = 544.945
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 8 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:27 . Memory (MB): peak = 1342.535 ; gain = 499.941
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:30 . Memory (MB): peak = 1342.535 ; gain = 544.945
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1342.535 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 10 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1345.094 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: f566efbb
+INFO: [Common 17-83] Releasing license: Synthesis
+51 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:43 . Memory (MB): peak = 1345.094 ; gain = 941.621
+INFO: [Common 17-1381] The checkpoint 'C:/Users/matth/Documents/CSSE4010/Tute 4/LabFourAssignment/LabFourAssignment.runs/synth_1/TopLevelSequenceDetector.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file TopLevelSequenceDetector_utilization_synth.rpt -pb TopLevelSequenceDetector_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Sep 17 12:41:51 2024...

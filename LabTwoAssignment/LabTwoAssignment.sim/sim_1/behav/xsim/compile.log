@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/ClockDivider.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'ClockDivider'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/matth/Documents/CSSE4010/Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/Counter.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Counter'

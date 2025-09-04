@@ -1,0 +1,16 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../LabThreeAssignment.srcs/sources_1/new/10sComplement.vhd" \
+"../../../../LabThreeAssignment.srcs/sources_1/new/ButtonCounter.vhd" \
+"../../../../../../Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/ClockDivider.vhd" \
+"../../../../../../Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/Counter.vhd" \
+"../../../../LabThreeAssignment.srcs/sources_1/new/FourBitAdder.vhd" \
+"../../../../../../Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/FourByOneMux.vhd" \
+"../../../../LabThreeAssignment.srcs/sources_1/new/SumCorrection.vhd" \
+"../../../../LabThreeAssignment.srcs/sources_1/new/TopLevelBCDAdder.vhd" \
+"../../../../LabThreeAssignment.srcs/sources_1/new/anode_selector.vhd" \
+"../../../../../../Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/hex_to_ssd.vhd" \
+"../../../../LabThreeAssignment.srcs/sim_1/new/tb_FourBtAdderSubtractor.vhd" \
+
+# Do not sort compile order
+nosort

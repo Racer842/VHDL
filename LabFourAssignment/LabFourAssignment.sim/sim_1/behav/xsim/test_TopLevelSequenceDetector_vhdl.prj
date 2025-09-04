@@ -1,0 +1,15 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../LabFourAssignment.srcs/sources_1/new/BCD_Counter.vhd" \
+"../../../../../../Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/ClockDivider.vhd" \
+"../../../../LabFourAssignment.srcs/sources_1/new/Display_Counter.vhd" \
+"../../../../LabFourAssignment.srcs/sources_1/new/Sequence_Detection_FSM.vhd" \
+"../../../../LabFourAssignment.srcs/sources_1/new/SixteenBitRegister.vhd" \
+"../../../../LabFourAssignment.srcs/sources_1/new/TopLevelSequenceDetector.vhd" \
+"../../../../LabFourAssignment.srcs/sources_1/new/TwoByOneMux.vhd" \
+"../../../../LabFourAssignment.srcs/sources_1/new/anode_select.vhd" \
+"../../../../../../Tute 2/LabTwoAssignment/LabTwoAssignment.srcs/sources_1/new/hex_to_ssd.vhd" \
+"../../../../LabFourAssignment.srcs/sim_1/new/test_TopLevelSequenceDetector.vhd" \
+
+# Do not sort compile order
+nosort
